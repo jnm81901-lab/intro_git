@@ -3,3 +3,4 @@
 - git add
 - git sau
 - git rm
+- git status 
