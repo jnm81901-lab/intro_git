@@ -4,3 +4,4 @@
 - git sau
 - git rm
 - git status 
+- test
